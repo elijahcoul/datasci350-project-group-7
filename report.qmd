@@ -31,7 +31,7 @@ report. The rubric asks for visible code, so leave that setting alone.
 Aim for 1,500 to 2,500 words, not counting code.
 -->
 
-# Research question
+# Research Question
 
 The primary questions were: "How does the percentage of women receiving prenatal care, as well as child and infant mortality rates, change over time"?, 
 with a focus on looking more closely at the correlation between the mortality metrics and the percentage of women receiving prenatal care. We were interested 
@@ -41,7 +41,8 @@ especially given the advancements in medicine and science towards improving mate
 The research question is worth inquiring because while such advancments exist today, there potentially are still global disparities in prenatal care education and accessibility, 
 given each country's unique healthcare infrastructure and economic stability. Women in the Southeast Asia may be predisposed to barriers such as stigma and discrimination and 
 financial and geographical barriers to specialized clinics for labs and ultrasounds. These factors may potentially impact child health, so we were motivated to investigate that by 
-looking at the mortality rates. We found out how the percentage of women who received prenatal care changed in these countries across the years, as well as [XYZ]
+looking at the mortality rates. We found out how the percentage of women who received prenatal care changed in these countries across the years, as well as the correlational relationship
+between percentage of women with prenatal care and the mortality indicators. 
 
 # Data
 
@@ -223,20 +224,15 @@ observations contributed more to the overall averages.
 A limitation that is worthy of noticing is that within the prenatal care data, the data is available only until 2018 for Afghanistan. 
 Also, not every year from 2000 has a percentage of women reported. For example,in Afghanistan, the years 2004-2005, 2007, 2009, 2013, 2016, and 2019
 do not have data to report for the metrics. It affects our comparison because for those years where data is missing, it is challenging to draw conclusions
-on whether certain countries have higher/lower percentages at particular times, as well as hard to make 100%-confident assumptions about overall trends. 
+on whether certain countries have higher/lower percentages at particular times, as well as hard to make 100%-confident assumptions about overall trends. Another 
+limitation to note is that the percentage of women who received prenatal care does not necessarily cover all aspects of prenatal care, including how many times women 
+received prenatal care, what kinds of procedures women underwent at their check-ups, whether there were existing comorbidities alongside pregnancy, healthcare education,
+others. Thus, the percentage of women receiving prenatal care doesn't necessarily suggest anything about quality, which could impact the infant and child mortality rates 
+as well. 
 
 Additionally, given that this is reported data and we were not able to manipulate or control conditions, we therefore are not able to exactly pinpoint causation
 (ex: increases in the percentage of women with access to prenatal care affects/causes changes in mortality rates). We can only draw correlational conclusions from 
 this analysis. 
-
-Be honest about what your data and your method cannot tell you.
-
-Useful things to write about:
-
-- Country-years with no measurement, and what dropping them does to your
-  comparison.
-- Indicators that measure something narrower than their name suggests.
-- Correlations you cannot read as causal, and why.
 
 # Conclusion
 
@@ -262,15 +258,8 @@ health outcomes while recognising that reducing mortality requires addressing a 
 
 Claude was used for @fig-first to learn how to add points on the graph in addition to lines, 
 and it suggested the usage of marker, which was accepted and understood to indicate that 
-points were desired for the visualization (editing/refining code). 
-
-ChatGPT was used to check for grammatical errors and improve clarity for the methods and statistical analysis sections.
-
-State how your group used AI tools. Name each tool. Say which parts of
-the work it touched, for example drafting code, debugging an error, or
-editing prose.
-
-Every group member must be able to explain any part of this submission.
+points were desired for the visualization (editing/refining code). ChatGPT was used to check for 
+grammatical errors and improve clarity for the methods and statistical analysis sections.
 
 # Contribution statement
 
